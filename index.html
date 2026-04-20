@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Magic Text</title>
+
+<style>   
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  position: relative;
+}
+
+
+.magic-text {
+  font-size: 120px;
+  font-weight: 900;
+  letter-spacing: 10px;
+  position: relative;
+
+
+  background: linear-gradient(90deg, #7ecbff, #ff6ec7);
+
+ 
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+
+.magic-text::after {
+  content: "MAGIC";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  background: linear-gradient(90deg, #7ecbff, #ff6ec7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+
+  filter: blur(15px);
+  opacity: 0.6;
+  z-index: -1;
+}
+
+</style> 
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="magic-text">MAGIC</h1>
+    </div>
+
+</body>
+
+</html>
